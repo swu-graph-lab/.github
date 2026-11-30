@@ -17,7 +17,7 @@ We study **graph learning**, **hypergraph clustering**, and **language-guided gr
 |---|---|---|
 | **LATCH** — LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction | **SIGKDD 2027 · Accepted** · [Publication record](https://longlonglin.github.io/publications/#2027) | [Release notice](https://github.com/swu-graph-lab/LATCH) · Code after online publication |
 | **LNAHC** — Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut | **ACM MM 2026** · [Conference record](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159) | [Project](https://swu-graph-lab.github.io/projects/lnahc/) · [Code](https://github.com/swu-graph-lab/LNAHC) · [Citation](https://github.com/swu-graph-lab/LNAHC/blob/main/CITATION.bib) |
-| **CoDiT** — Simple yet Effective Diffusion-based Graph Data Augmentation via Complementary Diffusion Transfer | **KDD 2026** · [Paper record](https://doi.org/10.1145/3770855.3817992) | [Code](https://github.com/swu-graph-lab/CoDiT) · [Citation](https://github.com/swu-graph-lab/CoDiT/blob/main/CITATION.bib) |
+| **CoDiT** — Simple yet Effective Diffusion-based Graph Data Augmentation via Complementary Diffusion Transfer | **SIGKDD 2026** · [Paper record](https://doi.org/10.1145/3770855.3817992) | [Code](https://github.com/swu-graph-lab/CoDiT) · [Citation](https://github.com/swu-graph-lab/CoDiT/blob/main/CITATION.bib) |
 | **AHPP** — Scalable Similarity Search Over Large Attributed Bipartite Graphs | **IEEE TKDE 2026** · [Paper](https://doi.org/10.1109/TKDE.2026.3676380) | [Code](https://github.com/swu-graph-lab/AHPP) · [Citation](https://github.com/swu-graph-lab/AHPP/blob/main/CITATION.bib) |
 | **NCSAC** — NCSAC: Effective Neural Community Search via Attribute-Augmented Conductance | **IEEE TKDE 2026** · [Paper record](https://doi.org/10.1109/TKDE.2025.3630626) | [Code](https://github.com/swu-graph-lab/NCSAC) · [Citation](https://github.com/swu-graph-lab/NCSAC/blob/main/CITATION.bib) |
 
@@ -25,7 +25,7 @@ Publication status is taken from the publisher records, official conference prog
 
 ### Resources for the community
 
-**[Awesome Clustering Research](https://github.com/swu-graph-lab/Awesome-Clustering-Research)** brings together biological clustering, hypergraph clustering and LLM-enhanced clustering. [Browse the interactive reading map →](https://swu-graph-lab.github.io/Awesome-Clustering-Research/)
+**[Clustering Research](https://github.com/swu-graph-lab/Awesome-Clustering-Research)** collects clustering papers we find worth reading. 我们收集的值得阅读的聚类论文，供学习和研究参考。 [Browse papers →](https://swu-graph-lab.github.io/Awesome-Clustering-Research/)
 
 ### Follow the work
 
