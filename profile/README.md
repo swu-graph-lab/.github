@@ -16,7 +16,7 @@ We study **graph learning**, **hypergraph clustering**, and **language-guided gr
 | Method | Publication | Explore |
 |---|---|---|
 | **LNAHC** — Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut | **ACM MM 2026** · [Conference record](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159) | [Project](https://swu-graph-lab.github.io/projects/lnahc/) · [Code](https://github.com/swu-graph-lab/LNAHC) · [Citation](https://github.com/swu-graph-lab/LNAHC/blob/main/CITATION.bib) |
-| **LATCH** — LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction | **SIGKDD 2027 · Accepted** · [Public announcement](https://cis.swu.edu.cn/info/1119/6104.htm) | [Publication record](https://longlonglin.github.io/publications/#2027) · Code is not public |
+| **LATCH** — LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction | **SIGKDD 2027 · Accepted** · [Public announcement](https://cis.swu.edu.cn/info/1119/6104.htm) | [Publication record](https://longlonglin.github.io/publications/#2027) · [Code release notice](https://github.com/swu-graph-lab/LATCH) · After online publication |
 
 Publication status is taken from the official conference programme, university announcement and [author publication list](https://longlonglin.github.io/publications/). Links to publication records are distinguished from full-text paper downloads.
 
