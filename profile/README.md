@@ -18,6 +18,10 @@ We study **graph learning**, **hypergraph clustering**, and **language-guided gr
 | **LNAHC** — Lightweight Neural Attributed Hypergraph Clustering via Multi-hop Attributed HNCut | **ACM MM 2026** · [Conference record](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf#page=159) | [Project](https://swu-graph-lab.github.io/projects/lnahc/) · [Code](https://github.com/swu-graph-lab/LNAHC) · [Citation](https://github.com/swu-graph-lab/LNAHC/blob/main/CITATION.bib) |
 | **LATCH** — LLM-Guided Text-Attributed Hypergraph Clustering via Risk-Aware Hyperedge Correction | **SIGKDD 2027 · Accepted** · [Public announcement](https://cis.swu.edu.cn/info/1119/6104.htm) | [Publication record](https://longlonglin.github.io/publications/#2027) · [Code release notice](https://github.com/swu-graph-lab/LATCH) · After online publication |
 
+| **HonorCut** — HonorCut: Higher-order Attributed Normalized Cut for Neural Attributed Graph Clustering | **ICDE 2027 · Accepted** · [Paper record](https://icde2027.github.io/accepted-papers.html) | [Code](https://github.com/swu-graph-lab/HonorCut) · [Citation](https://github.com/swu-graph-lab/HonorCut/blob/main/CITATION.bib) |
+| **CoDiT** — Simple yet Effective Diffusion-based Graph Data Augmentation via Complementary Diffusion Transfer | **KDD 2026** · [Paper record](https://doi.org/10.1145/3770855.3817992) | [Code](https://github.com/swu-graph-lab/CoDiT) · [Citation](https://github.com/swu-graph-lab/CoDiT/blob/main/CITATION.bib) |
+| **NCSAC** — NCSAC: Effective Neural Community Search via Attribute-Augmented Conductance | **IEEE TKDE 2026** · [Paper record](https://doi.org/10.1109/TKDE.2025.3630626) | [Code](https://github.com/swu-graph-lab/NCSAC) · [Citation](https://github.com/swu-graph-lab/NCSAC/blob/main/CITATION.bib) |
+
 Publication status is taken from the official conference programme, university announcement and [author publication list](https://longlonglin.github.io/publications/). Links to publication records are distinguished from full-text paper downloads.
 
 ### Resources for the community
